@@ -22,7 +22,6 @@ services:
       - "8888:8888"
     volumes:
       - .:/workspace
-      - ${SSD_MOUNT:-/workspace}:/workspace/external_ssd
     environment:
       - OLLAMA_HOST=http://ollama:11434
     depends_on:
